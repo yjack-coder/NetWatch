@@ -1,0 +1,9 @@
+#include "Shared.xcconfig"
+// Select your Apple Developer team in Xcode for the AppStore configuration.
+// Xcode Organizer manages distribution signing when uploading the archive.
+CODE_SIGN_STYLE = Automatic
+CODE_SIGN_IDENTITY = Apple Development
+DEVELOPMENT_TEAM =
+SWIFT_OPTIMIZATION_LEVEL = -O
+SWIFT_COMPILATION_MODE = wholemodule
+DEBUG_INFORMATION_FORMAT = dwarf-with-dsym

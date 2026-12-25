@@ -1,0 +1,14 @@
+.build/
+.cache/
+.config/
+.security/
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+.backups/
+*.log
+dist/
+APP_STORE_CHECKLIST.md
+PRIVACY.md

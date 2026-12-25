@@ -1,0 +1,17 @@
+// Keep this identifier for existing local history and notification permissions.
+// Replace it with an App ID you own BEFORE the first public release.
+PRODUCT_BUNDLE_IDENTIFIER = com.netwatch.mac
+PRODUCT_NAME = NetWatch
+MARKETING_VERSION = 1.0
+CURRENT_PROJECT_VERSION = 2
+MACOSX_DEPLOYMENT_TARGET = 13.0
+SWIFT_VERSION = 5.0
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon
+ENABLE_APP_SANDBOX = YES
+ENABLE_HARDENED_RUNTIME = YES
+CODE_SIGN_ENTITLEMENTS = Resources/NetWatch.entitlements
+CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO
+INFOPLIST_FILE = Resources/Info.plist
+GENERATE_INFOPLIST_FILE = NO
+OTHER_LDFLAGS = $(inherited) -lsqlite3
+LD_RUNPATH_SEARCH_PATHS = $(inherited) @executable_path/../Frameworks
